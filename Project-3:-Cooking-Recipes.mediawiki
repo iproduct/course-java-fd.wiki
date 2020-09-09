@@ -77,5 +77,5 @@ In addition to the above described functionality, the web application should all
 
 
 ----
-Copyright © 2003-2019 IPT - Intellectual Products & Technologies. All rights reserved.
+Copyright © 2003-2020 IPT - Intellectual Products & Technologies. All rights reserved.
 
